@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- MENU ENCABEZADO -->
+    <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="#">Faberie</a>
+            </div>
+ <!-- BOTÓN HAMBURGER -->
+        <div class="nav-responsive" id="btnHamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- NAV -->
+        <nav id="nav">
+            <ul>
+                <li><a href="#inicio" onclick="seleccionar()">INICIO</a></li>
+                <li><a href="#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
+                <li><a href="#habilidades" onclick="seleccionar()">HABILIDADES</a></li>
+                <li><a href="#portafolio" onclick="seleccionar()">PORTAFOLIO</a></li>
+                <li><a href="#contacto" onclick="seleccionar()">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </header>
+</div>
+
+<script>
+    const btn = document.getElementById("btnHamburger");
+    const nav = document.getElementById("nav");
+
+    btn.addEventListener("click", () => {
+        nav.classList.toggle("active");
+    });
+
+    function seleccionar(){
+        nav.classList.remove("active");
+    }
+</script>
+    <!-- SECCION INICIO -->
+    <section id="inicio" class="inicio">
+        <div class="contenido-banner">
+            <div class="contenedor-img">
+                <img src="imagenes/14e70bdc-8113-4348-8d64-e258c2f16855.jpg" alt="">
+            </div>
+            <h1>Valentina Serna</h1>
+            <h2>Estudiante de diseño hipermedia</h2>
+            <div class="redes-links">
+                 <a href="https://www.instagram.com/thvalet/?hl=es" target="_blank"><i class="fab fa-instagram"></i></a>
+                 <a href="https://www.linkedin.com/in/valentina-serna-405236293/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                 <a href="https://wa.me/573106786399" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                 <a href="https://mailto:sthvalentina@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION SOBRE MI -->
+    <section id="sobremi" class="sobremi">
+        <div class="contenido-seccion">
+            <h1>Sobre Mí</h1>
+            <h2>¡Hola! Mi nombre es Valentina</h2>
+            <p><span>Como diseñadora, me especializo en la creación de piezas gráficas a través de la técnica del collage. Además, me apasiona el desarrollo de identidad de marca, especialmente en el diseño y construcción de logotipos.</span></p>
+
+            <div class="fila">
+                <!-- datos personales -->
+                <div class="col">
+                    <h3>Datos Personales</h3>
+                    <ul>
+                        <li>
+                            <strong>Cumpleaños</strong>
+                            18-09-2004
+                        </li>
+                        <li>
+                            <strong>Teléfono</strong>
+                            3106786399
+                        </li>
+                        <li>
+                            <strong>Email</strong>
+                            valentt2004@gmail.com
+                        </li>
+                        <li>
+                            <strong>Cargo</strong>
+                            <span>Estudiante</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- intereses -->
+                <div class="col">
+                    <h3>INTERESES</h3>
+                    <div class="contenedor-intereses">
+                        <div class="interes">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <span>JUEGOS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-headphones"></i>
+                            <span>MÚSICA</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-plane"></i>
+                            <span>VIAJAR</span>
+
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-cookie"></i>
+                            <span>REPOSTERIA</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-book"></i>
+                            <span>LIBROS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-film"></i>
+                            <span>PELÍCULAS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-camera"></i>
+                            <span>FOTOS</span>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="habilidades" id="habilidades">
+            <h2>HABILIDADES</h2>
+            <div class="fila">
+                <!-- HABILIDADES -->
+                <div class="col">
+                    <h3>Habilidades en diseño</h3>
+                    <div class="skill">
+                        <span>Illustrator</span>
+                        <div class="barra-skill">
+                            <div class="progreso Illustrator">
+                                <span>58%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Photoshop</span>
+                        <div class="barra-skill">
+                            <div class="progreso Photoshop">
+                                <span>30%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Capcut</span>
+                        <div class="barra-skill">
+                            <div class="progreso Capcut">
+                                <span>50%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Figma</span>
+                        <div class="barra-skill">
+                            <div class="progreso Figma">
+                                <span>40%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>DaVinci</span>
+                        <div class="barra-skill">
+                            <div class="progreso DaVinci">
+                                <span>20%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Habilidades profesionales -->
+                <div class="col">
+                    <h3>Habilidades profesionales</h3>
+                    <div class="skill">
+                        <span>Proactiva</span>
+                        <div class="barra-skill">
+                            <div class="progreso Proactiva">
+                                <span>90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Competente</span>
+                        <div class="barra-skill">
+                            <div class="progreso Competente">
+                                <span>90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Adaptable</span>
+                        <div class="barra-skill">
+                            <div class="progreso Adaptable">
+                                <span>50%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Comprometida</span>
+                        <div class="barra-skill">
+                            <div class="progreso Comprometida">
+                                <span>95%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION PORTAFOLIO -->
+    <section id="portafolio" class="portafolio">
+        <div class="contenido-seccion">
+            <h2>PORTAFOLIO</h2>
+            <div class="galeria">
+                <div class="proyecto">
+                    <img src="imagenes/Harry p 1.png" alt="">
+                    <div class="overlay">
+                        <h3>Collage de Harry Potter</h3>
+                        <p>Elementos de Gryffindor</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="imagenes/Piratas del c.png" alt="">
+                    <div class="overlay">
+                        <h3>Collage de piratas del caribe</h3>
+                        <p>Elementos distintivos de la saga</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="imagenes/Los jh.png" alt="">
+                    <div class="overlay">
+                        <h3>Collage de los juegos del hambre</h3>
+                        <p>Interpretación del Presidente Snow con los tributos</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="imagenes/Harry p 2.png" alt="">
+                    <div class="overlay">
+                        <h3>Collage de Harry Potter</h3>
+                        <p>Relación entre Harry Potter y su madre</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="imagenes/Alicia.png" alt="">
+                    <div class="overlay">
+                        <h3>Collage de Alicia en el país de las maravillas</h3>
+                        <p>Elementos distintivos de la película</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION CONTACTO -->
+    <section id="contacto" class="contacto">
+       <form action="https://formsubmit.co/sthvalentina@gmail.com" method="POST">
+        <div class="contenido-seccion">
+            <h2>CONTACTO</h2>
+            <div class="input-group">
+
+               <label for="name">Nombre</label>
+               <input type="text" name="name" id="name" placeholder="Nombre">
+               <label for="phone">Teléfono</label>
+               <input type="tel" name="phone" id="phone" placeholder="Teléfono">
+               <label for="email">Email</label>
+               <input type="email" name="email" id="email" placeholder="Email">
+               <label for="message">Mensaje</label>
+               <textarea name="message" id="message" cols="30" rows="5" placeholder="Mensaje"></textarea>
+               <input class="btn" type="submit" value="Enviar">
+            </div>
+        </form>
+    <!-- footer -->
+    <footer>
+        <a href="#inicio" class="arriba">
+            <i class="fa-solid fa-angles-up"></i>
+        </a>
+         <div class="footer-content">
+            <p>&copy; 2025 Valentina Serna - Todos los derechos reservados</p>
+            <div class="social-links">
+                        <a href="https://www.instagram.com/thvalet/?hl=es" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/valentina-serna-405236293/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://wa.me/573106786399" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://mailto:sthvalentina@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
